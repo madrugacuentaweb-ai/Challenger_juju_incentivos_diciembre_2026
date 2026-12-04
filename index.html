@@ -243,6 +243,47 @@
     .footer-card .social-link span { font-size: 14px; }
     .footer-card .social-link:hover span { text-decoration: underline; text-underline-offset: 4px; }
     .footer-card .social-link:focus-visible { outline: 3px solid #7dd3fc; outline-offset: 4px; }
+    /* Ajuste editorial para pantallas pequeñas. */
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    table thead th { overflow-wrap: normal; word-break: normal; white-space: nowrap; }
+    .footer-card .footer-brand { max-width: 340px; }
+    #terms-modal.terms-slide { height: auto; max-height: none; overflow: visible; }
+    #terms-modal.terms-slide > .corporate-sheet { min-height: 100dvh; height: auto; max-height: none; }
+    #terms-modal .corporate-content { flex: 0 0 auto; }
+    #terms-modal .corporate-footer { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+    @media (max-width: 767px) {
+      main.min-h-\[1024px\] { gap: 16px; }
+      header > div:first-child > div { gap: 10px; }
+      header h1 { font-size: 22px !important; }
+      .reading-control { padding: 8px 10px; border-radius: 14px; }
+      .reading-title { font-size: 14px; }
+      #btn-theme-dark, #btn-theme-light { min-height: 44px; font-size: 14px; padding: 8px 10px; }
+      .reading-control .material-symbols-outlined { font-size: 22px; }
+      #btn-all { font-size: 14px; min-height: 36px; }
+      #category-chips { gap: 6px; }
+      #category-chips button { font-size: 13px; padding: 8px 12px; }
+      table thead th { font-family: Inter, sans-serif; font-size: 11px; letter-spacing: .02em; padding: 14px 8px; }
+      table thead th:first-child { width: 29%; }
+      table thead th:nth-child(2) { width: 51%; }
+      table thead th:last-child { width: 20%; }
+      #rows td:nth-child(2) { font-size: 15px; line-height: 1.4; }
+      #rows td:last-child span { font-size: 19px; }
+      .footer-card .footer-brand { width: 82%; max-width: 270px; }
+      .footer-card > div:first-child > div:last-child span { font-size: 14px; }
+      .footer-card .social-link span { font-size: 12px; }
+      #terms-modal .corporate-content { padding: 28px 24px 24px; }
+      #terms-modal .corporate-title { font-size: 19px; margin-bottom: 26px; gap: 10px; }
+      #terms-modal.terms-slide ol { font-size: 16px; line-height: 1.45; gap: 12px; text-align: left; }
+      #terms-modal .corporate-return { padding: 8px 24px 28px; }
+      #terms-modal .corporate-return button { min-height: 52px; font-size: 17px; padding: 14px 24px; max-width: 300px; }
+      .whatsapp-float { width: 48px; height: 48px; right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); }
+      .whatsapp-float svg { width: 27px; height: 27px; }
+      #products-slide > footer { padding-bottom: 64px; }
+    }
+    @media (max-width: 359px) {
+      table thead th { font-size: 10px; padding-inline: 6px; }
+      #terms-modal .corporate-title { font-size: 17px; }
+    }
   </style>
 </head>
 <body class="bg-obsidian text-snow font-sans antialiased m-0 p-0">
