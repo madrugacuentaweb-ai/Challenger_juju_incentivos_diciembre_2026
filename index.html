@@ -300,6 +300,54 @@
       #rows td { padding-inline: 6px; }
       #rows td:first-child > .line-label { font-size: 9px; padding-inline: 4px; }
     }
+    #terms-modal.management-terms { background: #040c1b; color: #dce4f2; padding: 20px 0 0; min-height: 100dvh; }
+    #terms-modal.management-terms > .management-sheet { max-width: 900px; min-height: calc(100dvh - 20px); background: #0b1730; border: 1px solid #17435a; border-radius: 28px 28px 0 0; overflow: hidden; }
+    #terms-modal .plan-header { display: flex; align-items: center; gap: 14px; padding: 24px; background: #071128; border-bottom: 1px solid #1a304e; }
+    #terms-modal .plan-header h2 { margin: 0; color: #fff; font: 800 20px/1.3 Inter,sans-serif; text-transform: uppercase; letter-spacing: .08em; }
+    #terms-modal .plan-header p { color: #71d9e6; margin: 4px 0 0; font-size: 15px; font-weight: 600; }
+    #terms-modal .plan-emblem { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #236078; border-radius: 50%; background: #092b40; color: #6ee4ef; flex-shrink: 0; font-size: 26px; }
+    #terms-modal .plan-close { margin-left: auto; flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: #ffffff14; color: #cbd5e1; }
+    #terms-modal .plan-content { padding: 20px 24px; }
+    #terms-modal .plan-intro { padding: 18px; background: #ffffff0a; border: 1px solid #ffffff1a; border-radius: 20px; font-size: 16px; line-height: 1.65; margin: 0 0 18px; }
+    #terms-modal strong { font-weight: 700; color: #f8fafc; }
+    #terms-modal .plan-card { padding: 20px; border: 1px solid #23667f; border-radius: 24px; background: #0b1e42; }
+    #terms-modal .plan-card-heading { display: flex; align-items: center; gap: 10px; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid #21516a; color: #6ee4ef; }
+    #terms-modal .plan-card-heading h3 { margin: 0; font-size: 17px; line-height: 1.35; font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+    #terms-modal .plan-official { margin-left: auto; color: #f4ce55; border: 1px solid #f4ce554d; border-radius: 999px; padding: 5px 12px; background: #f4ce550d; font-size: 13px; font-weight: 700; }
+    #terms-modal.management-terms .plan-rules { display: flex; flex-direction: column; gap: 14px; padding: 0; margin: 0; text-align: left; font: 400 16px/1.5 Inter,sans-serif; list-style: none; }
+    #terms-modal .plan-rules > li { display: flex; gap: 12px; align-items: flex-start; }
+    #terms-modal .plan-rules > li > .rule-number { display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 28px; height: 28px; margin: 0; border: 1px solid #25809a; border-radius: 50%; background: #0c465f; color: #75e1ed; font: 600 15px/1 Inter,sans-serif; }
+    #terms-modal .plan-return { padding: 24px; background: #071128; border-top: 1px solid #1a304e; }
+    #terms-modal .plan-return button { width: 100%; min-height: 64px; padding: 16px; display: flex; align-items: center; justify-content: center; gap: 14px; border-radius: 18px; color: #041329; background: linear-gradient(100deg,#1acbdd,#3984f5); font: 800 20px/1.3 Inter,sans-serif; box-shadow: 0 8px 20px #00bcd41a; }
+    .terms-open .whatsapp-float { display: none; }
+    html.light-theme #terms-modal.management-terms { background: #f1f5f9; color: #000; }
+    html.light-theme #terms-modal .management-sheet, html.light-theme #terms-modal .plan-content, html.light-theme #terms-modal .plan-intro, html.light-theme #terms-modal .plan-card { background: #fff; color: #000; }
+    html.light-theme #terms-modal .plan-intro { border-color: #cbd5e1; }
+    html.light-theme #terms-modal .plan-content strong { color: #000; }
+    html.light-theme #terms-modal .plan-card-heading { color: #07546b; }
+    html.light-theme #terms-modal .plan-official { color: #705400; border-color: #9b7b29; }
+    @media (max-width: 480px) {
+      #terms-modal.management-terms { padding-top: 12px; }
+      #terms-modal .plan-header { padding: 18px 16px; gap: 10px; }
+      #terms-modal .plan-header h2 { font-size: 15px; letter-spacing: .06em; }
+      #terms-modal .plan-header p { font-size: 13px; }
+      #terms-modal .plan-emblem { width: 40px; height: 40px; font-size: 23px; }
+      #terms-modal .plan-content { padding: 16px 14px; }
+      #terms-modal .plan-card { padding: 16px 12px; border-radius: 20px; }
+      #terms-modal .plan-card-heading { gap: 7px; }
+      #terms-modal .plan-card-heading h3 { font-size: 13px; }
+      #terms-modal .plan-official { padding: 4px 8px; font-size: 12px; }
+      #terms-modal .plan-rules > li { gap: 10px; }
+      #terms-modal .plan-return { padding: 18px 14px; }
+    }
+    body { padding-bottom: 0; }
+    #products-slide > footer { padding-bottom: 16px; }
+    #terms-modal .plan-return { padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+    .footer-card > div:first-child > div:first-child svg { width: 28px; height: 28px; }
+    .footer-card > div:first-child > div:first-child span { font-size: 14px; }
+    .rewards-guide { width: 100%; max-width: 900px; margin: 12px auto; }
+    .rewards-guide img { display: block; width: 100%; height: auto; }
+    @media (max-width: 767px) { .rewards-guide { margin: 8px auto; } }
   </style>
 </head>
 <body class="bg-obsidian text-snow font-sans antialiased m-0 p-0">
@@ -365,6 +413,10 @@
       </table>
     </section>
 
+    <figure class="rewards-guide">
+      <img src="premios_redime.svg" width="726.18" height="389.85" alt="¿Cómo funciona? 1. Acumula puntos por cada venta. 2. Redime tus puntos por los premios que más te gustan. 3. Tus puntos vencen cada 3 meses. Redímelos hoy." loading="lazy">
+    </figure>
+
     <footer class="w-full pt-2 pb-2 flex flex-col gap-6">
       <div class="w-full flex items-center gap-6">
         <div class="h-px flex-1 bg-line"></div>
@@ -391,14 +443,7 @@
               </svg>
               <span class="font-sans text-base font-medium text-silver">@challengercol</span></a>
           </div>
-          <div class="flex items-center gap-3">
-            <svg class="w-7 h-7 text-silver shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
-              <path d="M9.5 9.5c.3 1.8 2.2 3.7 4 4l1.2-1.2c.2-.2.5-.3.8-.2l1.5.5c.3.1.5.4.5.7v1.2c0 .4-.3.8-.8.8-4.5-.2-8.1-3.8-8.3-8.3 0-.5.4-.8.8-.8h1.2c.3 0 .6.2.7.5l.5 1.5c.1.3 0 .6-.2.8L9.5 9.5z" fill="currentColor" stroke="none"></path>
-            </svg>
-            <span class="font-sans text-xl font-bold text-snow tracking-tight">Whatsapp Ventas: 310 577 1416</span>
-          </div>
-        </div>
+</div>
 
         <div class="w-px h-24 bg-line shrink-0"></div>
 
@@ -407,57 +452,34 @@
     </footer>
   </main>
 
-  <div id="terms-modal" role="region" aria-labelledby="terms-modal-title" class="hidden terms-slide">
-    <div class="corporate-sheet">
-      <div class="corporate-masthead"><img src="Imagen_banner.jpg" alt="Challenger — La empresa más bonita de Colombia" class="w-full h-auto block"></div>
-      <div class="corporate-content">
-        <h2 id="terms-modal-title" tabindex="-1" class="corporate-title">Términos y condiciones:</h2>
-        <ol class="flex flex-col gap-3.5 font-sans text-[18px] leading-relaxed text-snow">
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">1.</span><span>Acumula puntos a partir de 2 unidades participantes.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">2.</span><span>Aplica solo para las referencias publicadas en esta pieza.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">3.</span><span>Aplica del 1 al 31 de diciembre del 2026.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">4.</span><span>No válido para ventas mayoristas ni institucionales.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">5.</span><span>No acumulan puntos el personal administrativo, bodegueros, dueños ni administradores de los almacenes.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">6.</span><span>Se pueden acumular puntos por máximo 40 unidades por vendedor en la liquidación.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">7.</span><span>En caso de encontrar inconsistencias en los reportes, se sanciona la cuenta por 3 meses, es decir, no se acumularán puntos durante ese período.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">8.</span><span>Los reportes deberán ser enviados por la gerencia de cuenta o administradores de punto de venta; estos deben ser enviados a más tardar el día 5 luego de finalizado el período a reportar.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">9.</span><span>Los clientes tienen máximo hasta la siguiente liquidación para reportar cualquier reclamación respecto al plan, este deberá reportarse en el formato diseñado para tal fin. No se aceptará ninguna excepción por ningún concepto.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">10.</span><span>Aplican términos y condiciones de la plataforma JUJU.</span></li>
-          <li class="flex gap-3"><span class="font-mono font-bold text-primary-container shrink-0">11.</span><span>La acumulación de puntos bajo esta dinámica no representa ninguna relación entre Challenger y los ganadores de los puntos, más allá de la relación comercial con el cliente.</span></li>
-        </ol>
-      </div>
-      <div class="corporate-return"><button type="button" onclick="closeTermsModal()">Volver a productos</button></div>
-      <div class="corporate-footer">    <footer class="w-full pt-2 pb-2 flex flex-col gap-6">
-      <div class="footer-card w-full rounded-xl bg-panel border border-line px-8 py-6 flex items-center justify-between gap-8">
-        <div class="flex flex-col gap-4">
-          <div class="flex items-center gap-8">
-            <a class="social-link flex flex-col items-center gap-1.5" href="https://www.facebook.com/ChallengerEnCasa/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Challenger (abre una nueva pestaña)">
-              <svg class="w-9 h-9 text-silver" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path>
-              </svg>
-              <span class="font-sans text-base font-medium text-silver">@ChallengerEnCasa</span></a>
-            <a class="social-link flex flex-col items-center gap-1.5" href="https://www.instagram.com/challengercol/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Challenger (abre una nueva pestaña)">
-              <svg class="w-9 h-9 text-silver" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
-                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-                <circle cx="12" cy="12" r="4"></circle>
-                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
-              </svg>
-              <span class="font-sans text-base font-medium text-silver">@challengercol</span></a>
-          </div>
-          <div class="flex items-center gap-3">
-            <svg class="w-7 h-7 text-silver shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
-              <path d="M9.5 9.5c.3 1.8 2.2 3.7 4 4l1.2-1.2c.2-.2.5-.3.8-.2l1.5.5c.3.1.5.4.5.7v1.2c0 .4-.3.8-.8.8-4.5-.2-8.1-3.8-8.3-8.3 0-.5.4-.8.8-.8h1.2c.3 0 .6.2.7.5l.5 1.5c.1.3 0 .6-.2.8L9.5 9.5z" fill="currentColor" stroke="none"></path>
-            </svg>
-            <span class="font-sans text-xl font-bold text-snow tracking-tight">Whatsapp Ventas: 310 577 1416</span>
-          </div>
-        </div>
-
-        <div class="w-px h-24 bg-line shrink-0"></div>
-
-        <div class="footer-brand"><img src="Challenger_logo.svg" width="810" height="159" alt="Challenger 60 años — La empresa más bonita de Colombia"></div>
-      </div>
-    </footer></div>
+  <div id="terms-modal" role="region" aria-labelledby="terms-modal-title" class="hidden terms-slide management-terms">
+    <div class="management-sheet">
+      <header class="plan-header">
+        <span class="plan-emblem material-symbols-outlined" aria-hidden="true">gavel</span>
+        <div><h2 id="terms-modal-title" tabindex="-1">Términos &amp; condiciones</h2><p>Campaña 60 Años Challenger</p></div>
+        <button type="button" class="plan-close" onclick="closeTermsModal()" aria-label="Volver al inicio"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      </header>
+      <section class="plan-content" aria-label="Condiciones de la campaña">
+        <p class="plan-intro">El presente programa aplica exclusivamente para asesores de ventas vinculados a puntos de venta participantes de la campaña <strong>Challenger 60 Años — Diciembre 2026.</strong></p>
+        <section class="plan-card" aria-labelledby="plan-rules-title">
+          <div class="plan-card-heading"><span class="material-symbols-outlined" aria-hidden="true">verified</span><h3 id="plan-rules-title">12 reglas del plan de incentivos</h3><span class="plan-official">Oficial</span></div>
+          <ol class="plan-rules">
+            <li><span class="rule-number" aria-hidden="true">1</span><span>Acumula puntos a partir de <strong>6 unidades</strong> participantes.</span></li>
+            <li><span class="rule-number" aria-hidden="true">2</span><span>Los puntos especiales solo aplican si se cumple el mínimo de 6 Und de la categoría y las mismas unidades en televisión y campanas.</span></li>
+            <li><span class="rule-number" aria-hidden="true">3</span><span>Aplica solo para las referencias publicadas en esta pieza.</span></li>
+            <li><span class="rule-number" aria-hidden="true">4</span><span>Aplica a partir del <strong>1 al 31 de Diciembre del 2026.</strong></span></li>
+            <li><span class="rule-number" aria-hidden="true">5</span><span>No válido para ventas mayoristas, ni institucionales.</span></li>
+            <li><span class="rule-number" aria-hidden="true">6</span><span>No acumulan puntos el personal administrativo, bodegueros, dueños, administradores de los almacenes.</span></li>
+            <li><span class="rule-number" aria-hidden="true">7</span><span>Se puede acumular puntos por máximo <strong>40 unidades por vendedor</strong> en la liquidación.</span></li>
+            <li><span class="rule-number" aria-hidden="true">8</span><span>En caso de encontrar inconsistencia en los reportes, se sanciona la cuenta por 3 meses, es decir, no se acumularán puntos durante ese periodo.</span></li>
+            <li><span class="rule-number" aria-hidden="true">9</span><span>Los reportes deberán ser enviados por la gerencia de cuenta o administradores de punto de venta, estos deben ser enviados a más tardar el día 5 luego de finalizado el período a reportar.</span></li>
+            <li><span class="rule-number" aria-hidden="true">10</span><span>Los clientes tienen máximo hasta la siguiente liquidación para reportar cualquier reclamación respecto al plan, este deberá reportarse en el formato diseñado para tal fin. No se aceptará ninguna excepción por ningún concepto.</span></li>
+            <li><span class="rule-number" aria-hidden="true">11</span><span>Aplica términos y condiciones de plataforma <strong>JUJU.</strong></span></li>
+            <li><span class="rule-number" aria-hidden="true">12</span><span>La acumulación de puntos bajo esta dinámica no representa ninguna relación entre Challenger y los ganadores de los puntos, más allá de la relación comercial con el cliente.</span></li>
+          </ol>
+        </section>
+      </section>
+      <nav class="plan-return" aria-label="Regresar"><button type="button" onclick="closeTermsModal()"><span class="material-symbols-outlined" aria-hidden="true">home</span>Volver al inicio</button></nav>
     </div>
   </div>
 
@@ -579,6 +601,7 @@
     }
     function syncSlide() {
       const terms = location.hash === '#terminos';
+      document.body.classList.toggle('terms-open', terms);
       document.getElementById('products-slide').classList.toggle('hidden', terms);
       document.getElementById('terms-modal').classList.toggle('hidden', !terms);
       document.title = terms ? 'Términos y condiciones · JUJU' : 'Incentivos Diciembre 2026 JUJU / Challenger 2026';
@@ -601,5 +624,4 @@
   </script>
 
 
-  <a class="whatsapp-float" href="https://wa.me/573105771416" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp Ventas al 310 577 1416 (abre una nueva pestaña)" title="WhatsApp Ventas · 310 577 1416"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.46 0 .1 5.36.1 11.95c0 2.1.55 4.15 1.6 5.96L0 24l6.24-1.64a11.9 11.9 0 0 0 5.8 1.48h.01C18.64 23.84 24 18.48 24 11.89c0-3.19-1.24-6.18-3.48-8.41zM12.05 21.82a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.88 9.88 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92a9.85 9.85 0 0 1 7.01 2.91 9.85 9.85 0 0 1 2.9 7.02c0 5.47-4.45 9.86-9.97 9.86zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.3 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg></a>
 </body></html>
