@@ -11,7 +11,16 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Incentivos Diciembre 2026 JUJU">
   <meta name="twitter:description" content="Challenger 2026">
-  <!-- Pendiente: URL pública e imagen local del banner para og:url, og:image y twitter:image. -->
+  <link rel="canonical" href="https://challenger-juju-diciembre-2026.vercel.app/">
+  <meta property="og:url" content="https://challenger-juju-diciembre-2026.vercel.app/">
+  <meta property="og:image" content="https://challenger-juju-diciembre-2026.vercel.app/Imagen_banner.jpg">
+  <meta property="og:image:secure_url" content="https://challenger-juju-diciembre-2026.vercel.app/Imagen_banner.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="926">
+  <meta property="og:image:height" content="510">
+  <meta property="og:image:alt" content="Ambiente Challenger con sala, cocina y electrodomésticos">
+  <meta name="twitter:image" content="https://challenger-juju-diciembre-2026.vercel.app/Imagen_banner.jpg">
+  <meta name="twitter:image:alt" content="Ambiente Challenger con sala, cocina y electrodomésticos">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script>
     tailwind.config = {
@@ -239,7 +248,7 @@
 <body class="bg-obsidian text-snow font-sans antialiased m-0 p-0">
   <main id="products-slide" class="min-h-[1024px] w-full px-8 py-5 flex flex-col gap-3.5" data-stitch-vh="min-h-[1024px]===min-h-screen">
     <div class="w-full rounded-xl overflow-hidden border border-line bg-panel">
-      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiHKNz34Dt8MTl4rHe_6QN9xPI_rtye76O1sME07FhMduSzpmlV-0eylAogI72MBGRN-fY5akJ03QUPkbotA5fRvCYt7LiSMVtICYPz2ekDv8JvN7OIh8O8F5zc_cbFX2VH2yfin9TGhIOpaQSohgR5sLAy9FWfcc910YTq4HTTVnCw9lj4ojKiYYRw7wYppYPr6WEbNPktLRy9S5LqIRvRTDy8D96TSN7K3KBgamsbgs9DlsDWOJFSDSx" alt="Challenger — La empresa más bonita de Colombia" class="w-full h-auto block">
+      <img src="Imagen_banner.jpg" alt="Challenger — La empresa más bonita de Colombia" class="w-full h-auto block">
     </div>
 
     <header class="w-full flex flex-col gap-3.5">
@@ -343,7 +352,7 @@
 
   <div id="terms-modal" role="region" aria-labelledby="terms-modal-title" class="hidden terms-slide">
     <div class="corporate-sheet">
-      <div class="corporate-masthead"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDiHKNz34Dt8MTl4rHe_6QN9xPI_rtye76O1sME07FhMduSzpmlV-0eylAogI72MBGRN-fY5akJ03QUPkbotA5fRvCYt7LiSMVtICYPz2ekDv8JvN7OIh8O8F5zc_cbFX2VH2yfin9TGhIOpaQSohgR5sLAy9FWfcc910YTq4HTTVnCw9lj4ojKiYYRw7wYppYPr6WEbNPktLRy9S5LqIRvRTDy8D96TSN7K3KBgamsbgs9DlsDWOJFSDSx" alt="Challenger — La empresa más bonita de Colombia" class="w-full h-auto block"></div>
+      <div class="corporate-masthead"><img src="Imagen_banner.jpg" alt="Challenger — La empresa más bonita de Colombia" class="w-full h-auto block"></div>
       <div class="corporate-content">
         <h2 id="terms-modal-title" tabindex="-1" class="corporate-title">Términos y condiciones:</h2>
         <ol class="flex flex-col gap-3.5 font-sans text-[18px] leading-relaxed text-snow">
@@ -510,7 +519,7 @@
       const terms = location.hash === '#terminos';
       document.getElementById('products-slide').classList.toggle('hidden', terms);
       document.getElementById('terms-modal').classList.toggle('hidden', !terms);
-      document.title = terms ? 'Términos y condiciones · JUJU' : 'Challenger · Puntos JUJU · Diciembre 2026';
+      document.title = terms ? 'Términos y condiciones · JUJU' : 'Incentivos Diciembre 2026 JUJU / Challenger 2026';
       if (terms) {
         window.scrollTo(0, 0);
         document.getElementById('terms-modal-title').focus({ preventScroll: true });
