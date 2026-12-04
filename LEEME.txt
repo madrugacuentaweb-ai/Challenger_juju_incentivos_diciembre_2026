@@ -1,0 +1,18 @@
+JUJU / CHALLENGER - DICIEMBRE 2026
+
+PARA SUBIR A GITHUB
+Sube el contenido de esta carpeta a la raiz del repositorio.
+index.html debe quedar en la raiz, junto a Challenger_logo.svg.
+No necesitas subir code.html, preview.html, preview-server.cjs ni la carpeta entrega.
+
+PARA PUBLICAR
+Importa el repositorio en Vercel como sitio HTML estatico, sin comando de compilacion.
+La raiz del proyecto debe ser la carpeta que contiene index.html.
+
+VISTA PREVIA DE WHATSAPP - PENDIENTE
+El titulo y la descripcion ya estan incluidos.
+Todavia faltan la imagen OG y la URL publica: no esta terminada la tarjeta de compartir.
+El banner conserva el enlace remoto original de Google; al intentar descargarlo devolvio una pagina de inicio de sesion. Su disponibilidad publica no esta comprobada.
+Cuando dispongas del archivo original del banner y de la URL de Vercel, se debe guardar la imagen localmente, actualizar ambos banners y agregar og:image, og:url y twitter:image con URLs absolutas.
+
+El sitio usa Tailwind, fuentes e iconos externos y requiere conexion a Internet.
